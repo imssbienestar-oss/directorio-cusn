@@ -11,6 +11,7 @@ import DiagnosticoUasForm from './pages/DiagnosticoUasForm';
 import ChecklistIntervencion from './pages/ChecklistIntervencion';
 import HomeCheck from './pages/HomeChecklist';
 import FormularioDirectores from './pages/FormularioDirectores';
+import FormularioOftalmologia from './pages/FormularioOftalmologia';
 
 function App() {
   return (
@@ -26,6 +27,7 @@ function App() {
         <Route path='/intervencion/formulario' element={<ChecklistIntervencion /> } />
         <Route path='/intervencion/inicio' element={<HomeCheck /> } />
         <Route path="/formulario-directores" element={<FormularioDirectores />} />
+        <Route path="/formulario-oftalmologia" element={<FormularioOftalmologia />} />  
       </Routes>
     </BrowserRouter>
   );
